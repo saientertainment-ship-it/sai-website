@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saientertainment-ship-it.github.io/sai-website/sitemap.xml
