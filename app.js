@@ -172,10 +172,10 @@ function weeklySection() {
   return '<section class="field section" data-theme="light" aria-labelledby="weekly-title"><div class="wrap weekly">'
     + '<div class="weekly-text"><h2 class="h-display" id="weekly-title" data-split="lines">' + esc(issue?.title || 'SAI Weekly.') + '</h2>'
     + (issue ? '<p class="label muted">Issue ' + esc(issue.issueNumber) + ' · ' + date(issue.publicationDate) + '</p>' : '')
-    + '<p class="lead weekly-lead">' + esc(issue?.description || 'Selected developments and deeper editorial features, brought together in a weekly edition. No issue has been published yet.') + '</p>'
+    + '<p class="lead weekly-lead">' + esc(issue?.description || 'Selected developments and deeper editorial features, brought together in a weekly edition. Five issues are available in the archive.') + '</p>'
     + '<ol class="contents" role="list">' + issueSections.map(label => '<li data-reveal><span class="t">' + esc(label) + '</span><span class="k">' + glyph('corner') + '</span></li>').join('') + '</ol>'
-    + '<div class="actions">' + action(issue ? 'issue/' + issue.slug : 'weekly/concept', issue ? 'Read the issue' : 'View cover concept') + arrowLink('weekly', 'Explore the archive') + '</div></div>'
-    + '<figure class="weekly-media weekly-cover">' + weeklyCover() + '<figcaption class="caption">Cover concept. No issue has been published.</figcaption></figure>'
+    + '<div class="actions">' + action('weekly', 'Explore the archive') + '</div></div>'
+    + '<figure class="weekly-media weekly-cover">' + '<img src="weekly/assets/img/cover-05.jpg" alt="Pong consoles at the National Videogame Museum" loading="lazy"><figcaption class="caption">SAI Weekly · Issue 05</figcaption></figure>'
     + '</div></section>';
 }
 
@@ -298,21 +298,12 @@ function article(item) {
 
 /* ---------- SAI Weekly ---------- */
 
-function weeklyBlock(issue, withArchiveLink = true) {
-  return '<div class="weekly weekly--page">'
-    + '<figure class="weekly-cover" data-mask>' + (issue ? picture(issue) : weeklyCover()) + '</figure>'
-    + '<div class="weekly-text"><h2 class="h2" data-split="lines">' + esc(issue?.title || 'Edition in preparation.') + '</h2>'
-    + (issue ? '<p class="label muted">Issue ' + esc(issue.issueNumber) + ' · ' + date(issue.publicationDate) + '</p>' : '')
-    + '<p class="lead weekly-lead">' + esc(issue?.description || 'Selected developments and deeper editorial features, brought together in a weekly edition. No issue has been published yet.') + '</p>'
-    + '<div class="actions">' + action(issue ? 'issue/' + issue.slug : 'weekly/concept', issue ? 'Read the issue' : 'View cover concept') + (withArchiveLink ? arrowLink('weekly', 'Explore the archive') : '') + '</div></div></div>';
-}
-
 function weekly() {
-  const archiveList = editions.slice(1).map(item => '<li>' + link('issue/' + item.slug, 'Issue ' + item.issueNumber + ' — ' + item.title, 'link') + ' · ' + date(item.publicationDate) + '</li>').join('');
   return pageHead({ title: 'SAI Weekly', lead: 'A selective digest of global gaming, with original features and a wider view of the week.', crumbs: [['home', 'SAI']], meta: '<p class="label muted">The digital magazine</p>' })
-    + '<section class="field section" data-theme="light"><div class="wrap">' + weeklyBlock(editions[0], false)
-    + '<div class="previous">' + sectionHead('Previous issues.') + (archiveList ? '<ul class="issue-list">' + archiveList + '</ul>' : emptyState('No previous issues.', 'The archive will grow as issues are published.')) + '</div>'
-    + '</div></section>';
+    + '<section class="field section" data-theme="light"><div class="wrap">'
+    + '<p><a class="link" href="weekly/index.html">Browse all five issues</a></p>'
+    + '<ol class="issue-list">' + [1, 2, 3, 4, 5].map(number => '<li><a class="link" href="weekly/issue.html?n=' + number + '">Issue 0' + number + '</a></li>').join('')
+    + '</ol></div></section>';
 }
 
 function weeklyConcept() {

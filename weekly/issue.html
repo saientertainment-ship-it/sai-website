@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAI Weekly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,300..700;1,400&family=Noto+Sans+KR:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="weekly.css">
+</head>
+<body>
+<div class="viewer-bar">
+  <a class="brand" href="index.html"><b>SAI</b> Weekly</a>
+  <span id="where"></span>
+  <nav id="issues"></nav>
+  <button id="mode" type="button">Spreads / Single</button>
+  <button id="print" type="button">Print / PDF (A4)</button>
+</div>
+<main id="book" class="book"></main>
+<script src="assets/img/credits.js"></script>
+<script>
+  const n = Math.min(5, Math.max(1, parseInt(new URLSearchParams(location.search).get('n') || '1', 10)));
+  document.getElementById('issues').innerHTML = [1,2,3,4,5].map(i => `<a href="issue.html?n=${i}" class="${i===n?'on':''}">No. 0${i}</a>`).join('');
+  const s = document.createElement('script'); s.src = `data/issue-0${n}.js`;
+  s.onload = () => { document.getElementById('where').textContent = `No. ${window.SAI_ISSUE.no} · ${window.SAI_ISSUE.dateLong}`; const r = document.createElement('script'); r.src = 'weekly.js'; document.body.appendChild(r); };
+  document.body.appendChild(s);
+</script>
+</body>
+</html>
