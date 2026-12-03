@@ -45,11 +45,15 @@ const pageHead = ({ title, lead = '', meta = '', crumbs = [], cat = '', theme = 
   + (lead || meta ? '<div class="page-intro"><p class="lead" data-reveal>' + esc(lead) + '</p>' + (meta ? '<div class="page-meta" data-reveal>' + meta + '</div>' : '<div></div>') + '</div>' : '')
   + '</div></header>';
 
-const row = item => '<a class="row" href="#article/' + esc(item.slug) + '" data-row>'
+const row = (item, { showCover = false } = {}) => {
+  const withCover = showCover && item.coverImage;
+  return '<a class="row' + (withCover ? ' row--illustrated' : '') + '" href="#article/' + esc(item.slug) + '" data-row>'
+  + (withCover ? '<span class="row-cover" aria-hidden="true">' + picture(item) + '</span>' : '')
   + '<span class="row-cat label">' + esc(categoryTitle(item.primaryCategory)) + '</span>'
   + '<span class="row-title">' + esc(item.title) + '</span>'
   + '<span class="row-kind">' + esc(item.contentType) + (item.publishedAt ? ' · ' + date(item.publishedAt) : '') + (item.readingTime ? ' · ' + esc(item.readingTime) + ' min' : '') + '</span>'
   + '<span class="row-arrow">' + arrow + '</span></a>';
+};
 
 // A published story as a visual piece: cover, meta, title, summary.
 const storyPiece = (item, variant = '', loading = 'lazy') => '<a class="piece story ' + variant + '" href="#article/' + esc(item.slug) + '" data-piece>'
@@ -249,7 +253,7 @@ function archive(kind, id, params) {
       ? '<div class="results">' + sectionHead(isSearch ? 'Search results.' : 'Latest stories.', list.length ? '<p class="muted results-count" role="status">' + list.length + (list.length === 1 ? ' story' : ' stories') + '</p>' : '')
         + (category && list.length
           ? '<div class="feature-grid stories-grid">' + list.slice(0, 4).map((item, i) => storyPiece(item, i ? ['story-b', 'story-c', 'story-d'][i - 1] : 'feature-lead', i ? 'lazy' : 'eager')).join('') + '</div>'
-            + (list.length > 4 ? '<div class="rows more-rows">' + list.slice(4).map(row).join('') + '</div>' : '')
+            + (list.length > 4 ? '<div class="rows more-rows">' + list.slice(4).map(item => row(item, { showCover: true })).join('') + '</div>' : '')
           : rows(list, emptyText, eligible.length ? 'No matches.' : isSearch ? 'Nothing to search yet.' : 'Nothing published here yet.')) + '</div>'
       : '');
 
@@ -281,7 +285,7 @@ function article(item) {
     + '<h1 class="article-title" data-split="words">' + esc(item.title) + '</h1>'
     + '<p class="standfirst" data-reveal>' + esc(item.subtitle || item.summary) + '</p>'
     + '<p class="byline" data-reveal><span>' + esc(item.author) + '</span><span>' + date(item.publishedAt) + (item.updatedAt ? ' · Updated ' + date(item.updatedAt) : '') + '</span>' + (item.readingTime ? '<span>' + esc(item.readingTime) + ' min read</span>' : '') + '</p>'
-    + '<figure class="article-figure"><div class="frame">' + picture(item, 'eager') + '</div>' + (item.imageCredit ? '<figcaption class="caption">' + (url(item.imageSource) ? '<a class="link" href="' + url(item.imageSource) + '">' + esc(item.imageCredit) + '</a>' : esc(item.imageCredit)) + '</figcaption>' : '') + '</figure>'
+    + '<figure class="article-figure"><div class="frame">' + picture(item, 'eager') + '</div>' + (item.imageCredit ? '<figcaption class="caption">' + (url(item.imageSource) ? '<a class="link" href="' + url(item.imageSource) + '">' + esc(item.imageCredit) + '</a>' : esc(item.imageCredit)) + (url(item.imageLicense) ? ' · <a class="link" href="' + url(item.imageLicense) + '">' + esc(item.imageLicenseName) + ' license</a>' : '') + '</figcaption>' : '') + '</figure>'
     + '</div></header>'
     + '<div class="field" data-theme="light"><div class="wrap"><div class="prose">' + blocks
     + (item.correctionNote ? '<div class="note"><h2>Correction</h2><p>' + esc(item.correctionNote) + '</p></div>' : '')
