@@ -1,6 +1,6 @@
 import { articles, categories, channels, issues, issueSections, storyMapEntries } from './content/editorial.js';
 import { about, campaigns, description, project, standards } from './content/pages.js';
-import { actionSteps, arrow, arrowUp, artFor, glyph, weeklyCover } from './art.js';
+import { aboutArt, actionSteps, arrow, arrowUp, artFor, categoryArtwork, eraIcon, glyph, heroArt, weeklyCover } from './art.js';
 import { initMotion, teardownMotion, animateMenu } from './motion.js';
 
 const main = document.querySelector('#main');
@@ -28,17 +28,6 @@ const link = (route, label, className = '') => '<a class="' + className + '" hre
 const action = (route, label, ghost = false) => '<a class="action' + (ghost ? ' action--ghost' : '') + '" href="#' + esc(route) + '"><span>' + esc(label) + '</span>' + actionSteps + '</a>';
 const arrowLink = (route, label) => '<a class="arrow-link" href="#' + esc(route) + '"><span class="link">' + esc(label) + '</span>' + arrow + '</a>';
 
-// Brand photography (SAI_Phase_2 / SAI_Phase_3 mockups, resized for the web)
-const kit = (name, alt, { loading = 'lazy', sizes = '(min-width: 1024px) 50vw, 100vw', priority = false } = {}) =>
-  '<img src="assets/kit/' + name + '-1500.jpg" srcset="assets/kit/' + name + '-760.jpg 760w, assets/kit/' + name + '-1500.jpg 1500w" sizes="' + sizes + '" width="1500" height="1060" alt="' + esc(alt) + '" loading="' + loading + '" decoding="async"' + (priority ? ' fetchpriority="high"' : '') + '>';
-
-const categoryArt = {
-  worlds: ['worlds-set', 'SAI Fictional Worlds sticker sheet with individual stickers'],
-  craft: ['craft-set', 'SAI Developer’s Desk sticker sheet with individual stickers'],
-  play: ['play-set', 'SAI Gaming Icons sticker sheet with individual stickers'],
-  industry: ['industry-set', 'SAI Gaming Through Time sticker sheet with individual stickers'],
-  culture: ['culture-set', 'SAI coaster collection, one coaster for each editorial section']
-};
 const shortLabel = { worlds: 'Worlds & lore', craft: 'Making games', play: 'Playing games', industry: 'The business', culture: 'Games & society' };
 
 /* ---------- Shared building blocks ---------- */
@@ -46,7 +35,7 @@ const shortLabel = { worlds: 'Worlds & lore', craft: 'Making games', play: 'Play
 function picture(item, loading = 'lazy') {
   return item.coverImage
     ? '<img class="cover-image' + (item.coverFit === 'contain' ? ' fit-contain' : '') + '" src="' + url(item.coverImage) + '" alt="' + esc(item.coverImageAlt) + '" width="' + esc(item.coverWidth || 1200) + '" height="' + esc(item.coverHeight || 800) + '" loading="' + loading + '" decoding="async">'
-    : '<div class="placeholder">' + artFor(item.primaryCategory || 'pattern') + '</div>';
+    : '<div class="placeholder">' + categoryArtwork(item.primaryCategory) + '</div>';
 }
 
 const pageHead = ({ title, lead = '', meta = '', crumbs = [], cat = '', theme = 'light', split = 'words' }) =>
@@ -82,9 +71,8 @@ const catSwitch = current => '<nav class="cat-switch" aria-label="Editorial sect
 /* ---------- Home ---------- */
 
 function heroSection(featured) {
-  const windowContent = featured && featured.coverImage
-    ? picture(featured, 'eager')
-    : kit('press-edition', 'The SAI Press Edition: rigid box, SAI Weekly, sticker archives and editorial cards in the Digital Archive identity', { loading: 'eager', sizes: '100vw', priority: true });
+  // The gap always opens onto the archive pattern itself, never onto a story's cover.
+  const windowContent = heroArt();
   const foot = featured
     ? '<div class="hero-cta"><p class="lead">' + esc(featured.title) + '</p><p class="muted">' + esc(featured.summary) + ' ' + date(featured.publishedAt) + '</p>' + action('article/' + featured.slug, 'Read the story') + '</div>'
     : '<div class="hero-cta"><p class="lead">Stories about games and the people, creative decisions and industries that shape them.</p><div class="actions">' + action('stories', 'Explore the archive') + arrowLink('about', 'Meet SAI') + '</div></div>';
@@ -118,10 +106,10 @@ function explorerSection(headingLevel = 'h2', title = 'Five perspectives.') {
     + entries.map(([key, item], i) => '<li class="cat-row" data-cat="' + key + '"><a class="cat-link" href="#category/' + key + '">'
       + '<span class="cat-num">0' + (i + 1) + '</span><span class="cat-name" data-cat-name>' + esc(item.title) + '</span><span class="cat-arrow">' + arrowUp + '</span>'
       + '<span class="cat-desc">' + esc(item.description) + '</span>'
-      + '<span class="cat-inline">' + kit(categoryArt[key][0], categoryArt[key][1], { sizes: '100vw' }) + '</span>'
+      + '<span class="cat-inline" aria-hidden="true">' + categoryArtwork(key) + '</span>'
       + '</a></li>').join('')
     + '</ol><div class="cat-preview" aria-hidden="true"><div class="cat-preview-frame">'
-    + entries.map(([key], i) => kit(categoryArt[key][0], '', { sizes: '40vw' }).replace('<img ', '<img data-preview="' + key + '"' + (i === 0 ? ' class="is-current"' : '') + ' ')).join('')
+    + entries.map(([key], i) => '<div class="preview-art' + (i === 0 ? ' is-current' : '') + '" data-preview="' + key + '">' + categoryArtwork(key) + '</div>').join('')
     + '</div><div class="cat-preview-text">' + entries.map(([key, item], i) => '<div data-preview-text="' + key + '"' + (i ? ' hidden' : '') + '><span class="label">' + esc(shortLabel[key]) + '</span><p>' + esc(item.description) + '</p></div>').join('') + '</div></div>'
     + '</div></div></section>';
 }
@@ -166,14 +154,13 @@ function latestSection() {
 }
 
 const eras = ['Arcade', 'Game Cartridge', '8-Bit Graphics', '16-Bit Worlds', 'Handheld', 'Optical Disc', 'Early 3D', 'PC Gaming', 'Online Play', 'Indie Games', 'Virtual Reality', 'Digital Library'];
-const eraFile = (label, i) => String(i + 1).padStart(2, '0') + '-' + label.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 function erasSection() {
   return '<section class="field section eras" data-theme="light" aria-labelledby="eras-title">'
-    + '<div class="wrap eras-intro"><h2 class="h2" id="eras-title" data-split="lines">Gaming Through Time.</h2><p class="lead muted">Twelve designs from the SAI sticker archive. Every change of form leaves something in between the last way we played and the next.</p></div>'
+    + '<div class="wrap eras-intro"><h2 class="h2" id="eras-title" data-split="lines">Gaming Through Time.</h2><p class="lead muted">Twelve forms of play, drawn as one archive. Every change of form leaves something in between the last way we played and the next.</p></div>'
     + '<div class="eras-track-wrap" tabindex="0" role="region" aria-label="Gaming Through Time, twelve designs. Scroll horizontally."><ol class="eras-track" role="list">'
-    + eras.map((label, i) => '<li class="era"><img src="assets/kit/eras/' + eraFile(label, i) + '.png" width="412" height="412" alt="" loading="lazy" decoding="async"><span class="era-n label muted">' + String(i + 1).padStart(2, '0') + ' / 12</span><h3>' + esc(label) + '</h3></li>'
+    + eras.map((label, i) => '<li class="era">' + eraIcon(i) + '<span class="era-n label muted">' + String(i + 1).padStart(2, '0') + ' / 12</span><h3>' + esc(label) + '</h3></li>'
       + (i < eras.length - 1 ? '<li class="era-gap' + (i === 5 ? ' is-amber' : '') + '" aria-hidden="true">' + glyph('step') + '</li>' : '')).join('')
-    + '</ol></div><p class="wrap caption eras-caption">Sticker archive 02, SAI Press Edition.</p></section>';
+    + '</ol></div></section>';
 }
 
 function weeklySection() {
@@ -184,7 +171,7 @@ function weeklySection() {
     + '<p class="lead weekly-lead">' + esc(issue?.description || 'Selected developments and deeper editorial features, brought together in a weekly edition. No issue has been published yet.') + '</p>'
     + '<ol class="contents" role="list">' + issueSections.map(label => '<li data-reveal><span class="t">' + esc(label) + '</span><span class="k">' + glyph('corner') + '</span></li>').join('') + '</ol>'
     + '<div class="actions">' + action(issue ? 'issue/' + issue.slug : 'weekly/concept', issue ? 'Read the issue' : 'View cover concept') + arrowLink('weekly', 'Explore the archive') + '</div></div>'
-    + '<figure class="weekly-media">' + kit('weekly', 'SAI Weekly print concept: covers and the Weekly Brief and Cover Story spreads', { sizes: '(min-width: 1024px) 45vw, 100vw' }) + '<figcaption class="caption">Print concept from the SAI brand kit. No issue has been published.</figcaption></figure>'
+    + '<figure class="weekly-media weekly-cover">' + weeklyCover() + '<figcaption class="caption">Cover concept. No issue has been published.</figcaption></figure>'
     + '</div></section>';
 }
 
@@ -251,7 +238,7 @@ function archive(kind, id, params) {
     meta: category ? '<ul class="covers" role="list">' + category.topics.map(topicLabel => '<li>' + glyph('corner') + esc(topicLabel) + '</li>').join('') + '</ul>' : ''
   });
 
-  const media = category ? '<section class="field" data-theme="light"><div class="wrap"><figure class="cat-hero-media" data-mask>' + kit(categoryArt[id][0], categoryArt[id][1], { loading: 'eager', sizes: '100vw' }) + '</figure><p class="caption cat-hero-caption">From the SAI brand kit.</p></div></section>' : '';
+  const media = category ? '<section class="field" data-theme="light"><div class="wrap"><figure class="cat-hero-media" data-mask>' + categoryArtwork(id) + '</figure></div></section>' : '';
 
   const form = filters.length
     ? '<form id="filters" class="filters" data-route="' + esc(category ? 'category/' + id : kind) + '" role="search"><div class="filter-fields">' + filters.join('') + '</div><button class="action" type="submit"><span>' + (isSearch ? 'Search' : 'Apply filters') + '</span>' + actionSteps + '</button></form>'
@@ -375,7 +362,7 @@ const valueRows = list => '<ol class="values" role="list">' + list.map(([title, 
 
 function aboutPage() {
   return pageHead({ title: 'About SAI', lead: description, crumbs: [['home', 'SAI']], meta: '<p class="tagline">What happens in between<span class="amber-cell" aria-hidden="true"></span></p>' })
-    + '<section class="field" data-theme="light"><div class="wrap"><figure class="about-figure" data-mask>' + kit('desk', 'SAI desk mat and keyboard in the Digital Archive identity', { loading: 'eager', sizes: '100vw' }) + '</figure></div></section>'
+    + '<section class="field" data-theme="light"><div class="wrap"><figure class="about-figure" data-mask>' + aboutArt() + '</figure></div></section>'
     + '<section class="field section" data-theme="light"><div class="wrap">' + valueRows(about) + '<div class="about-links">' + arrowLink('standards', 'Editorial Standards') + arrowLink('corrections', 'Corrections Policy') + arrowLink('contact', 'Contact') + '</div></div></section>'
     + explorerSection('h2', 'Five perspectives.');
 }

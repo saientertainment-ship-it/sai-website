@@ -14,8 +14,8 @@ Run `python -m http.server 8000` from the repository root and open `http://local
 - `grid.js` draws the hero's archive pattern on canvas (corner and step tiles that morph under the pointer; dormant when idle, static under reduced motion).
 - `art.js` builds brand artwork from the kit's corner and step modules: campaign illustrations, the Weekly cover concept and small glyphs.
 - `style.css` contains brand tokens, the type scale, layout, section identities, view-transition and reduced-motion rules.
-- `assets/kit/` contains web-sized brand mockups and the Gaming Through Time stickers from the approved brand kit.
-- `assets/articles/` contains article covers. The current four are free-licensed Wikimedia Commons files (CC BY, CC BY-SA or public domain), credited on each article. Optional `coverFit: 'contain'` shows a logo whole instead of cropping it.
+- The site uses no merchandise or mockup photography. Hero, section, About, Weekly and Gaming Through Time visuals are drawn in `art.js` from the brand modules.
+- `assets/articles/` contains article covers: free-licensed Wikimedia Commons photos (CC BY, CC BY-SA), credited on each article. A story without `coverImage` shows its section's illustration. Optional `coverFit: 'contain'` shows a logo whole instead of cropping it.
 - `DESIGN.md` documents the tokens, type, modules and motion rules.
 - `content/editorial.js` owns category definitions and the editable article, edition, contact and Story Map records.
 - `content/pages.js` contains institutional and campaign copy.

@@ -142,7 +142,8 @@ function homeMotion(scope, mm, first) {
   const lineA = hero.querySelector('.hero-line--a');
   const lineB = hero.querySelector('.hero-line--b');
   const win = hero.querySelector('.hero-window');
-  const img = win.querySelector('img');
+  const img = win.querySelector('svg');
+  const heroModules = img ? img.querySelectorAll('.m') : [];
   const foot = hero.querySelectorAll('.hero-cta > *, .hero-index a');
 
   // Entrance: each slogan line rises out of its own mask, from opposite sides.
@@ -185,6 +186,9 @@ function homeMotion(scope, mm, first) {
       .fromTo(img, { scale: 1.25 }, { scale: 1, ease: 'none' }, 0)
       // while the gap is a hairline it reads as a stone rule; the photograph arrives as it widens
       .fromTo(img, { opacity: 0 }, { opacity: 1, ease: 'none', duration: 0.12 }, 0.02)
+      // the archive tiles pop into the widening gap one by one
+      // fromTo, not from: invalidateOnRefresh would otherwise re-read scale 0 as the end state
+      .fromTo(heroModules, { scale: 0, transformOrigin: '50% 50%' }, { scale: 1, ease: 'back.out(2)', duration: 0.25, stagger: { amount: 0.45, from: 'center' } }, 0.05)
       .to(canvas, { opacity: 0.35, ease: 'none' }, 0);
     return () => gsap.set([lineA, lineB, win, img, canvas, hero.querySelector('.hero-foot')], { clearProps: 'all' });
   });
@@ -236,7 +240,7 @@ function homeMotion(scope, mm, first) {
         scrollTrigger: { trigger: wrap, start: 'center center', end: () => '+=' + distance(), pin: eras, scrub: 0.5, invalidateOnRefresh: true, anticipatePin: 1 }
       });
       eras.querySelectorAll('.era').forEach(era => {
-        gsap.from(era.querySelector('img'), {
+        gsap.from(era.querySelector('.era-icon'), {
           rotate: -6, scale: 0.86, opacity: 0.4, ease: 'none',
           scrollTrigger: { trigger: era, containerAnimation: tween, start: 'left right', end: 'left 55%', scrub: true }
         });
@@ -286,6 +290,8 @@ function piecesMotion(scope) {
     tl.fromTo(media, { clipPath: from }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.4, ease: 'expo.inOut' })
       .from(art, { scale: 1.35, duration: 2, ease: MOTION.ease.out, clearProps: 'transform' }, 0) // hands hover back to CSS
       .from(piece.querySelectorAll('.piece-body > *'), { y: 32, opacity: 0, duration: 0.9, ease: MOTION.ease.soft, stagger: 0.08 }, 0.5);
+    const drawn = media.querySelector('svg');
+    if (drawn) { const a = assemble(drawn); if (a) tl.add(a, 0.35); }
     gsap.fromTo(media, { yPercent: 3 }, {
       yPercent: -3, ease: 'none',
       scrollTrigger: { trigger: piece, start: 'top bottom', end: 'bottom top', scrub: true }
@@ -368,15 +374,25 @@ function revealMotion(scope) {
   });
 }
 
+// Illustrations assemble: their modules scale in from scattered points, like cells settling into a grid.
+export function assemble(svg, { delay = 0, amount = 0.9 } = {}) {
+  const modules = svg?.querySelectorAll('.m');
+  if (!modules?.length || !motionAllowed()) return null;
+  // scale only: some modules carry their own opacity as part of the drawing
+  return window.gsap.fromTo(modules, { scale: 0, transformOrigin: '50% 50%' }, {
+    scale: 1, duration: 0.55, delay,
+    ease: 'back.out(1.8)', stagger: { amount, from: 'random' }
+  });
+}
+
 function maskMotion(scope) {
   const { gsap } = window;
   scope.querySelectorAll('[data-mask]').forEach(el => {
     const media = el.querySelector('img, svg');
-    gsap.fromTo(el, { clipPath: 'inset(0% 0% 100% 0%)' }, {
-      clipPath: 'inset(0% 0% 0% 0%)', duration: 1.2, ease: 'expo.inOut',
-      scrollTrigger: { trigger: el, start: 'top 90%', once: true }
-    });
-    if (media) gsap.from(media, { scale: 1.12, duration: 1.6, ease: MOTION.ease.out, scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
+    const tl = gsap.timeline({ scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
+    tl.fromTo(el, { clipPath: 'inset(0% 0% 100% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.2, ease: 'expo.inOut' });
+    if (media) tl.from(media, { scale: 1.12, duration: 1.6, ease: MOTION.ease.out }, 0);
+    if (media?.tagName.toLowerCase() === 'svg') { const a = assemble(media); if (a) tl.add(a, 0.3); }
   });
 }
 
@@ -446,6 +462,7 @@ function explorerMotion(scope, mm) {
           onComplete: () => { if (outgoing && outgoing !== incoming && active !== prev) outgoing.classList.remove('is-current'); }
         });
         gsap.to(incoming, { scale: 1, duration: 1.1, ease: MOTION.ease.out });
+        assemble(incoming.querySelector('svg'), { amount: 0.5 });
       }
       texts.forEach(text => { text.hidden = text.dataset.previewText !== cat; });
       const shown = texts.find(text => !text.hidden);

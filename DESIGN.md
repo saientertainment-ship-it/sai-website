@@ -40,4 +40,4 @@ Corner fragment and three-cell step from `SAI_Phase_1/04_Pattern`, built in `art
 Scroll motion is scrubbed or played once; nothing moves on its own for more than 5 seconds (the ticker is scroll-driven, the canvas goes dormant). Everything is reverted per route (`teardownMotion`). With reduced motion or without GSAP every element is shown in its final state.
 
 ## Images
-Brand mockups in `assets/kit/` (from the kit). News photography in `assets/articles/` must be free-licensed or permission-cleared, credited in `imageCredit` with `imageSource`. Logos use `coverFit: 'contain'` and are never cropped.
+No merchandise or mockup photography appears on the site. Section illustrations (`categoryArtwork`: Worlds ridges, Craft blueprint, Play level, Industry stacks, Culture ring), `heroArt`, `aboutArt`, `eraIcon` and `weeklyCover` are drawn from the modules, and their `.m` elements assemble on reveal. News photography in `assets/articles/` must be free-licensed or permission-cleared, credited in `imageCredit` with `imageSource`. Logos use `coverFit: 'contain'` and are never cropped.

@@ -23,13 +23,6 @@ export const articles = [
     contentType: 'News',
     publishedAt: '2026-12-03',
     readingTime: 4,
-    coverImage: 'assets/articles/gta-logos-1500.jpg',
-    coverImageAlt: 'The Grand Theft Auto series logo, white lettering with a purple and orange outline, on a dark green ground',
-    coverWidth: 1500,
-    coverHeight: 844,
-    coverFit: 'contain',
-    imageCredit: 'Grand Theft Auto logo. Wikimedia Commons, public domain (text logo); trademark of Rockstar Games.',
-    imageSource: 'https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_logo_series_(with_gradient).png',
     body: [
       { heading: 'What Happened?', text: 'Rockstar Games released Grand Theft Auto VI on 19 November 2026 for PlayStation 5 and Xbox Series X|S. It is the eighth main entry in the series and the first since Grand Theft Auto V in 2013.\n\nThe game is set in Leonida, a fictional state modelled on Florida, and its Miami-inspired Vice City. It follows Jason Duval and Lucia Caminos, a couple pulled into a state-wide conspiracy after a robbery goes wrong. Lucia is the series’ first female protagonist who is not optional.\n\nRockstar first confirmed the project in February 2022 and formally revealed it on 5 December 2023. The release then moved twice before settling on its November date.' },
       { heading: 'Why It Matters.', text: 'Wikipedia’s summary of launch coverage reports 32.5 million copies sold before release and US$3.79 billion in day-one retail sales, which it describes as the biggest entertainment launch in history. It also lists a critics’ score of 99 on Metacritic.\n\nThose figures are reported, not audited by SAI, and early sales numbers are often revised. Even with that caution, the scale changes how the rest of the industry plans its calendar, its marketing and its expectations of what a single release can do.' },
