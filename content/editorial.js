@@ -9,7 +9,7 @@ export const categories = {
 };
 
 // Published 3 December 2026 by the SAI Editorial Desk. Facts are attributed to the linked sources;
-// images are free-licensed files from Wikimedia Commons, credited under each cover.
+// Cover images are credited to their respective sources under each story.
 export const articles = [
   {
     id: 'a-2026-001',
@@ -25,6 +25,12 @@ export const articles = [
     contentType: 'News',
     publishedAt: '2026-12-03',
     readingTime: 4,
+    coverImage: "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/39ak81277255o9/72074994d6364ad0de8872aa971fc47653f644ab.jpg",
+    coverImageAlt: "Grand Theft Auto VI image from Rockstar’s launch gallery announcement",
+    coverWidth: 3840,
+    coverHeight: 2160,
+    imageCredit: "Image: Rockstar Games",
+    imageSource: "https://www.rockstargames.com/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery",
     body: [
       { heading: 'What Happened?', text: 'Rockstar Games released Grand Theft Auto VI on 19 November 2026 for PlayStation 5 and Xbox Series X|S. It is the eighth main entry in the series and the first since Grand Theft Auto V in 2013.\n\nThe game is set in Leonida, a fictional state modelled on Florida, and its Miami-inspired Vice City. It follows Jason Duval and Lucia Caminos, a couple pulled into a state-wide conspiracy after a robbery goes wrong. Lucia is the series’ first female protagonist who is not optional.\n\nRockstar first confirmed the project in February 2022 and formally revealed it on 5 December 2023. The release then moved twice before settling on its November date.' },
       { heading: 'Why It Matters.', text: 'Wikipedia’s summary of launch coverage reports 32.5 million copies sold before release and US$3.79 billion in day-one retail sales, which it describes as the biggest entertainment launch in history. It also lists a critics’ score of 99 on Metacritic.\n\nThose figures are reported, not audited by SAI, and early sales numbers are often revised. Even with that caution, the scale changes how the rest of the industry plans its calendar, its marketing and its expectations of what a single release can do.' },
@@ -52,12 +58,12 @@ export const articles = [
     contentType: 'News',
     publishedAt: '2026-12-03',
     readingTime: 3,
-    coverImage: 'assets/articles/worlds-2026-barclays-1500.jpg',
-    coverImageAlt: 'The Barclays Center arena in Brooklyn seen from its front plaza on a bright day, with a curved video screen across the facade',
-    coverWidth: 1500,
-    coverHeight: 1125,
-    imageCredit: 'Barclays Center, Brooklyn. Photo: Bf0325, CC BY 4.0, via Wikimedia Commons.',
-    imageSource: 'https://commons.wikimedia.org/wiki/File:Barclays_Center_-_front_view.jpg',
+    coverImage: "https://static.invenglobal.com/upload/image/2026/11/16/r1794855099964826.jpeg",
+    coverImageAlt: "Bilibili Gaming at the 2026 League of Legends Worlds final",
+    coverWidth: 708,
+    coverHeight: 398,
+    imageCredit: "Image: Riot Games / Inven Global",
+    imageSource: "https://www.invenglobal.com/articles/28661/bilibili-gaming-win-worlds-2026-beating-geng-3-1-in-the-final",
     body: [
       { heading: 'What Happened?', text: 'Bilibili Gaming (BLG), representing China’s LPL, won the 2026 League of Legends World Championship on 14 November at the Barclays Center in Brooklyn, New York. They lost the first game of the best-of-five final to Gen.G of Korea’s LCK, then won three in a row.\n\nBLG mid laner Zhuo “Knight” Ding was named Most Valuable Player. It is BLG’s first world title, two years after they lost the 2024 final.' },
       { heading: 'Why It Matters.', text: 'The result is the LPL’s first world title since 2021 and ends a run of four consecutive LCK championships from 2022 to 2025. Knight became the first Chinese mid laner to win Worlds, and BLG’s Park “Viper” Do-hyeon won his second title after his 2021 win with Edward Gaming.\n\nIt was also the first Worlds final held on the East Coast of the United States, and the first since 2021 not to feature T1.' },
@@ -85,12 +91,10 @@ export const articles = [
     contentType: 'News',
     publishedAt: '2026-12-03',
     readingTime: 3,
-    coverImage: 'assets/articles/tga-stage-1500.jpg',
-    coverImageAlt: 'A wide view from the audience towards the lit stage of The Game Awards ceremony in 2023',
-    coverWidth: 1500,
-    coverHeight: 371,
-    imageCredit: 'The Game Awards 2023 ceremony stage. Photo: Andy Robinson, CC BY-SA 4.0, via Wikimedia Commons.',
-    imageSource: 'https://commons.wikimedia.org/wiki/File:The_Game_Awards_2023_stage_2.png',
+    coverImage: "https://static.gameinformer.com/sites/default/files/styles/content_header_l/public/2026/11/17/327afc26/tga_keyart_2026.jpg.webp",
+    coverImageAlt: "The Game Awards 2026 key art accompanying the nominees announcement",
+    imageCredit: "Image: The Game Awards / Game Informer",
+    imageSource: "https://gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026",
     body: [
       { heading: 'What Happened?', text: 'The Game Awards announced its 2026 nominees on 17 November. The Game of the Year shortlist has six titles: 007 First Light (IO Interactive), Control Resonant (Remedy Entertainment), Grand Theft Auto VI (Rockstar Games), The Legend of Zelda: Ocarina of Time (Nintendo), Phantom Blade Zero (S-Game) and Resident Evil Requiem (Capcom).\n\nGrand Theft Auto VI leads all games with eight nominations. The show, hosted and produced by Geoff Keighley, takes place on 10 December at the Peacock Theater in Los Angeles.' },
       { heading: 'Why It Matters.', text: 'Nominees were chosen by a jury drawn from 160 media outlets, with specialist juries for categories such as accessibility and esports. Games released on or before 20 November were eligible, which brought Grand Theft Auto VI in by a single day.\n\nThis year the show will also stream on Disney+ and, for the first time, inside Roblox. Where an awards show is watched says as much about the industry as who wins.' },
@@ -119,12 +123,12 @@ export const articles = [
     contentType: 'Analysis',
     publishedAt: '2026-12-03',
     readingTime: 3,
-    coverImage: 'assets/articles/switch2-dock-1500.jpg',
-    coverImageAlt: 'A Nintendo Switch 2 console standing in its black dock, with dark controllers attached on both sides',
-    coverWidth: 1500,
-    coverHeight: 805,
-    imageCredit: 'Nintendo Switch 2 in its dock. Photo: Crisco 1492, CC BY-SA 4.0, via Wikimedia Commons.',
-    imageSource: 'https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg',
+    coverImage: "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000130792/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940",
+    coverImageAlt: "The Legend of Zelda: Ocarina of Time Nintendo Switch 2 edition artwork",
+    coverWidth: 2400,
+    coverHeight: 1350,
+    imageCredit: "Image: Nintendo",
+    imageSource: "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
     body: [
       { heading: 'What Happened?', text: 'Nintendo released The Legend of Zelda: Ocarina of Time for Nintendo Switch 2 on 5 November 2026, developed by Nintendo EPD. Wikipedia’s list of the year’s releases records a Metacritic score of 95 for the new version.\n\nThe game is one of six nominees for Game of the Year at The Game Awards on 10 December.' },
       { heading: 'Why It Matters.', text: 'The original Ocarina of Time, released in 1998, has long held the highest critics’ average on Metacritic, at 99. Grand Theft Auto VI has now matched that score, according to Wikipedia’s summary of its reception.\n\nA remake competing for the year’s top award raises a question the medium keeps returning to: how much of a world’s value lies in the original design, and how much in how it is rebuilt for each new generation of hardware.' },

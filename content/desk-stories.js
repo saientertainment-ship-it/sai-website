@@ -18,14 +18,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Blender_Graphic_Menu.jpg/960px-Blender_Graphic_Menu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An archival screenshot of a 3D production interface",
-    "coverWidth": 1152,
-    "coverHeight": 775,
-    "imageCredit": "Context image: Jeremy B / Wikimedia Commons, CC BY-SA 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Blender_Graphic_Menu.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLicenseName": "CC BY-SA 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -47,7 +39,13 @@ export const deskStories = [
       "how-a-ghost-sketch-became-waltz-and-jam"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Steambot_KA_NOLOGO_16x9_CLOSEUP-cd2a6426d727ea6578e7.jpg",
+    "coverImageAlt": "Rayman Legends Retold official artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Ubisoft / Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/12/03/rayman-legends-retold-art-direction/"
   },
   {
     "id": "a-2026-desk-023",
@@ -68,14 +66,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Xbox_Series_X_2.jpg/960px-Xbox_Series_X_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A black Xbox Series X console",
-    "coverWidth": 4200,
-    "coverHeight": 4928,
-    "imageCredit": "Context image: Der. Bellemer / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_2.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -97,7 +87,13 @@ export const deskStories = [
       "dragonwilds-revisits-runescapes-past-through-mounts-and-decor"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/ArcRaiders_Keyart_Main-014b1343ab13b8fee7b2.jpg",
+    "coverImageAlt": "ARC Raiders official key art",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Embark Studios / Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/"
   },
   {
     "id": "a-2026-desk-001",
@@ -118,14 +114,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/RGB_gaming_headset_on_desk_with_ambient_lighting.jpg/960px-RGB_gaming_headset_on_desk_with_ambient_lighting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A gaming headset on a desk lit by colored lights",
-    "coverWidth": 1796,
-    "coverHeight": 4000,
-    "imageCredit": "Context image: SankalpSasnur / Wikimedia Commons, CC0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:RGB_gaming_headset_on_desk_with_ambient_lighting.jpg",
-    "imageLicense": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "imageLicenseName": "CC0",
     "body": [
       {
         "heading": "What Happened?",
@@ -147,7 +135,13 @@ export const deskStories = [
       "jetbrains-renews-its-top-tier-godot-sponsorship"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/12/063c3d008987e0409fb726a9fbb70ceaaa4bdf17-scaled.jpg",
+    "coverImageAlt": "PlayStation Link accessory lineup",
+    "coverWidth": 2560,
+    "coverHeight": 1440,
+    "imageCredit": "Image: Sony Interactive Entertainment / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/"
   },
   {
     "id": "a-2026-desk-002",
@@ -168,14 +162,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sajik_Arena_for_2023_Worlds.jpg/960px-Sajik_Arena_for_2023_Worlds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "The stage and crowd at the 2023 Worlds venue in Sajik Arena",
-    "coverWidth": 1313,
-    "coverHeight": 1062,
-    "imageCredit": "Context image: LLA / Wikimedia Commons, CC BY 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Sajik_Arena_for_2023_Worlds.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by/3.0",
-    "imageLicenseName": "CC BY 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -197,7 +183,13 @@ export const deskStories = [
       "xbox-tests-several-kinds-of-trial-window-in-one-free-play-days-lineup"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/12/c2ca073e43d80186da1c4baa7d3a19b75854a1e2.jpg",
+    "coverImageAlt": "PlayStation Partner Awards 2026 Japan Asia",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Sony Interactive Entertainment / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/"
   },
   {
     "id": "a-2026-desk-022",
@@ -218,14 +210,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Xbox_series_s_controller.jpg/960px-Xbox_series_s_controller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A controller for the Xbox Series S",
-    "coverWidth": 3096,
-    "coverHeight": 4128,
-    "imageCredit": "Context image: Microsoft / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox_series_s_controller.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -247,7 +231,13 @@ export const deskStories = [
       "playstation-link-opens-up-to-a-wider-group-of-accessory-makers"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FY26-Social-FPD_12-3-2026_1920x1080-393c8b59cb9925984b42.jpg",
+    "coverImageAlt": "Xbox Free Play Days December 3 lineup graphic",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/12/03/free-play-days-12-03-2026/"
   },
   {
     "id": "a-2026-desk-024",
@@ -268,14 +258,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Tokyo_Skyline20210123.jpg/960px-Tokyo_Skyline20210123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "Tokyo buildings stretching toward the horizon",
-    "coverWidth": 2048,
-    "coverHeight": 1366,
-    "imageCredit": "Context image: Nryate / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Tokyo_Skyline20210123.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -297,7 +279,13 @@ export const deskStories = [
       "second-stone-opens-a-door-to-its-own-shadow"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/DTWallpaper-V4-1920x1080-1-e82dafcd47b8288d9463.jpg",
+    "coverImageAlt": "State of Decay 3 Game Preview announcement artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Undead Labs / Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/"
   },
   {
     "id": "a-2026-desk-003",
@@ -318,14 +306,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bordercollie-ankc-agility.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "coverImageAlt": "A red and white border collie negotiating an agility obstacle",
-    "coverWidth": 600,
-    "coverHeight": 476,
-    "imageCredit": "Context image: Amos T Fairchild / Wikimedia Commons, CC BY-SA 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Bordercollie-ankc-agility.jpg",
-    "imageLicense": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "imageLicenseName": "CC BY-SA 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -347,7 +327,13 @@ export const deskStories = [
       "queens-domain-puts-an-aerial-dash-at-the-heart-of-discovery"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/12/1a4984c5ddecf294dae9436dcb48340dc43bd5a7.png",
+    "coverImageAlt": "Waltz and Jam official artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Flyway Games / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/12/02/how-one-ghost-sketch-became-waltz-and-jam-coming-to-ps5-on-december-3/"
   },
   {
     "id": "a-2026-desk-005",
@@ -368,14 +354,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bodiam-castle-10My8-1197.jpg/960px-Bodiam-castle-10My8-1197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "The stone walls of Bodiam Castle seen across the moat",
-    "coverWidth": 1348,
-    "coverHeight": 899,
-    "imageCredit": "Context image: Antony McCallum / Wikimedia Commons, CC BY-SA 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Bodiam-castle-10My8-1197.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLicenseName": "CC BY-SA 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -397,7 +375,13 @@ export const deskStories = [
       "how-a-ghost-sketch-became-waltz-and-jam"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/12/5834438c348f343f7a95e13d0e7e91afc5dfac4e.jpg",
+    "coverImageAlt": "Queen’s Domain official game artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Freshly Baked Games / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/"
   },
   {
     "id": "a-2026-desk-004",
@@ -418,14 +402,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Boxing_ring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "coverImageAlt": "A rectangular ring bordered by ropes",
-    "coverWidth": 500,
-    "coverHeight": 283,
-    "imageCredit": "Context image: Slr722x / Wikimedia Commons, CC BY 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Boxing_ring.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by/3.0",
-    "imageLicenseName": "CC BY 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -447,7 +423,13 @@ export const deskStories = [
       "helldivers-2-tests-a-smaller-warbond-with-helldrivers"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/12/d1220f834a0749bf8ac76c4863ea9e93c15eda20.jpg",
+    "coverImageAlt": "EA Sports UFC 6 Pride FC Expansion artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: EA Sports / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/"
   },
   {
     "id": "a-2026-desk-026",
@@ -468,14 +450,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Xbox_Series_X%E3%81%A8Series_S.jpg/960px-Xbox_Series_X%E3%81%A8Series_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "Xbox Series X and Series S consoles side by side",
-    "coverWidth": 3840,
-    "coverHeight": 2160,
-    "imageCredit": "Context image: Kyu3a / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X%E3%81%A8Series_S.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -497,7 +471,13 @@ export const deskStories = [
       "playstation-link-opens-up-to-a-wider-group-of-accessory-makers"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XBOX-CLI-JPG-736961031f271cc49b94-scaled.jpg",
+    "coverImageAlt": "Xbox developer publishing tools announcement graphic",
+    "coverWidth": 2560,
+    "coverHeight": 1440,
+    "imageCredit": "Image: Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
   },
   {
     "id": "a-2026-desk-027",
@@ -518,14 +498,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Gaming_computers_%281%29.jpg/960px-Gaming_computers_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A row of gaming computers and their displays",
-    "coverWidth": 5472,
-    "coverHeight": 3648,
-    "imageCredit": "Context image: Notdjey / Wikimedia Commons, CC BY 2.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Gaming_computers_(1).jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by/2.0",
-    "imageLicenseName": "CC BY 2.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -547,7 +519,13 @@ export const deskStories = [
       "playstation-partner-awards-widen-their-japan-and-asia-categories"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/IndieSelects_December2026_Laurel_Wire-85ff5cd9e6d9a49ac9ab.jpg",
+    "coverImageAlt": "December 2026 Xbox Indie Selects lineup art",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: ID@Xbox / Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/12/02/indie-selects-december/"
   },
   {
     "id": "a-2026-desk-008",
@@ -568,14 +546,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/D%C3%BClmen%2C_Rorup%2C_NSG_Roruper_Holz_--_2021_--_8194.jpg/960px-D%C3%BClmen%2C_Rorup%2C_NSG_Roruper_Holz_--_2021_--_8194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A wooded path in the Roruper Holz nature reserve",
-    "coverWidth": 6720,
-    "coverHeight": 4480,
-    "imageCredit": "Context image: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Rorup,_NSG_Roruper_Holz_--_2021_--_8194.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -597,7 +567,13 @@ export const deskStories = [
       "hela-sends-a-tiny-familiar-through-an-ailing-witchs-world"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/12/288c731ce3d37cc07691d167aa3ce2cea094ab3e.jpg",
+    "coverImageAlt": "Second Stone official game artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Skyward Entertainment / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/"
   },
   {
     "id": "a-2026-desk-028",
@@ -618,14 +594,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Pito_level_editor.png/960px-Pito_level_editor.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A level-editor screenshot showing a block-built scene",
-    "coverWidth": 1260,
-    "coverHeight": 702,
-    "imageCredit": "Context image: Doctryna / Wikimedia Commons, CC0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Pito_level_editor.png",
-    "imageLicense": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "imageLicenseName": "CC0",
     "body": [
       {
         "heading": "What Happened?",
@@ -647,7 +615,13 @@ export const deskStories = [
       "second-stone-opens-a-door-to-its-own-shadow"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hero-e810484fb6ddc65a8cda.jpg",
+    "coverImageAlt": "The Eternal Castle official game artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: The Eternal Castle development team / Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/12/01/inside-the-eternal-castles-strange-and-surreal-post-ai-world/"
   },
   {
     "id": "a-2026-desk-031",
@@ -668,14 +642,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Orange-red_fungi_on_forest_floor.jpg/960px-Orange-red_fungi_on_forest_floor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "Orange-red fungi growing on the forest floor",
-    "coverWidth": 1080,
-    "coverHeight": 1350,
-    "imageCredit": "Context image: Harikrishnan S / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Orange-red_fungi_on_forest_floor.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -697,7 +663,13 @@ export const deskStories = [
       "second-stone-opens-a-door-to-its-own-shadow"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/image-8-a4ae78298b11c5333046.jpg",
+    "coverImageAlt": "Marathon Symbiosis update art showing the changed Perimeter map",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Bungie / Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis/"
   },
   {
     "id": "a-2026-desk-041",
@@ -718,14 +690,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Collision_2024_-_RCZ_9190_-_Apple_Vision_Pro_Headset.jpg/960px-Collision_2024_-_RCZ_9190_-_Apple_Vision_Pro_Headset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An Apple Vision Pro headset photographed at Collision 2024",
-    "coverWidth": 2746,
-    "coverHeight": 3075,
-    "imageCredit": "Context image: Collision Conf / Wikimedia Commons, CC BY 2.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Collision_2024_-_RCZ_9190_-_Apple_Vision_Pro_Headset.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by/2.0",
-    "imageLicenseName": "CC BY 2.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -747,7 +711,13 @@ export const deskStories = [
       "rayman-legends-retold-rebuilds-a-familiar-art-style-in-3d"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://godotengine.org/storage/blog/covers/apple-vision-pro-support-godot-xr.jpg",
+    "coverImageAlt": "Godot’s Apple Vision Pro support announcement artwork",
+    "coverWidth": 1280,
+    "coverHeight": 720,
+    "imageCredit": "Image: Godot Engine",
+    "imageSource": "https://godotengine.org/article/godot-apple-vision-pro/"
   },
   {
     "id": "a-2026-desk-007",
@@ -768,14 +738,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PlayStation_5_and_DualSense.jpg/960px-PlayStation_5_and_DualSense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A PlayStation 5 console and DualSense controller",
-    "coverWidth": 1430,
-    "coverHeight": 1722,
-    "imageCredit": "Context image: Osh33m / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -797,7 +759,13 @@ export const deskStories = [
       "helldivers-2-tests-a-smaller-warbond-with-helldrivers"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/12/ab08d92d25b4fce20aaa5767d8137101576a1f92.jpg",
+    "coverImageAlt": "RuneScape: Dragonwilds Timeless Treasures artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Jagex / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/"
   },
   {
     "id": "a-2026-desk-009",
@@ -818,14 +786,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Playstation_DualSense_Controller.png/960px-Playstation_DualSense_Controller.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A white DualSense controller",
-    "coverWidth": 3120,
-    "coverHeight": 2760,
-    "imageCredit": "Context image: Alex Cochrane / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -847,7 +807,13 @@ export const deskStories = [
       "dragonwilds-revisits-runescapes-past-through-mounts-and-decor"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2026/12/80160d14174768ea39da1f58f974913b8d02ee80.jpg",
+    "coverImageAlt": "Helldivers 2 Helldrivers Warbond artwork",
+    "coverWidth": 1969,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Arrowhead Game Studios / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/"
   },
   {
     "id": "a-2026-desk-033",
@@ -868,14 +834,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Xbox_Series_X_2.jpg/960px-Xbox_Series_X_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An Xbox Series X console standing upright",
-    "coverWidth": 4200,
-    "coverHeight": 4928,
-    "imageCredit": "Context image: Der. Bellemer / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_2.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -897,7 +855,13 @@ export const deskStories = [
       "playstation-link-opens-up-to-a-wider-group-of-accessory-makers"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XGP_ComingSoon011226_16x9_FBXTH_N_CW90_GBL_MGP_N_N_1_EN-US-441f6a9e568cdcc928ff.jpg",
+    "coverImageAlt": "December 2026 Xbox Game Pass lineup art",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
   },
   {
     "id": "a-2026-desk-010",
@@ -918,14 +882,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sajik_Arena_for_2023_Worlds.jpg/960px-Sajik_Arena_for_2023_Worlds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A crowd facing the illuminated stage at an esports event",
-    "coverWidth": 1313,
-    "coverHeight": 1062,
-    "imageCredit": "Context image: LLA / Wikimedia Commons, CC BY 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Sajik_Arena_for_2023_Worlds.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by/3.0",
-    "imageLicenseName": "CC BY 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -947,7 +903,13 @@ export const deskStories = [
       "godots-sixth-xr-jam-produces-28-games-on-an-adrift-theme"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2026/12/278ef0aa958d1b2902481c4a5c02dbdc7b3b14b6.jpg",
+    "coverImageAlt": "PlayStation Blog Game of the Year Awards 2026 ballot artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Sony Interactive Entertainment / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/"
   },
   {
     "id": "a-2026-desk-011",
@@ -968,14 +930,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/20231122_Gongchen_Bridge_02.jpg/960px-20231122_Gongchen_Bridge_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "Gongchen Bridge over the Grand Canal in Hangzhou",
-    "coverWidth": 1800,
-    "coverHeight": 1200,
-    "imageCredit": "Context image: Windmemories / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:20231122_Gongchen_Bridge_02.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -997,7 +951,13 @@ export const deskStories = [
       "hela-sends-a-tiny-familiar-through-an-ailing-witchs-world"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/11/6b4ad0b2311cf04ed08dc93f4e04b19f053c7477.jpg",
+    "coverImageAlt": "Jiangnan expansion artwork from Where Winds Meet",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Where Winds Meet / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/"
   },
   {
     "id": "a-2026-desk-036",
@@ -1018,14 +978,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Wood_mouse-field_mouse_%28Apodemus_sylvaticus%29_-_geograph.org.uk_-_7804072.jpg/960px-Wood_mouse-field_mouse_%28Apodemus_sylvaticus%29_-_geograph.org.uk_-_7804072.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A wood mouse photographed near Alnwick",
-    "coverWidth": 1600,
-    "coverHeight": 1200,
-    "imageCredit": "Context image: Russel Wills / Wikimedia Commons, CC BY-SA 2.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Wood_mouse-field_mouse_(Apodemus_sylvaticus)_-_geograph.org.uk_-_7804072.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/2.0",
-    "imageLicenseName": "CC BY-SA 2.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1047,7 +999,13 @@ export const deskStories = [
       "where-winds-meet-follows-the-waterways-into-jiangnan"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Co-op-01df937a6bd2e375e7b6-1024x576.jpg",
+    "coverImageAlt": "Gameplay screenshot from Hela: of Mice & Magic",
+    "coverWidth": 1024,
+    "coverHeight": 576,
+    "imageCredit": "Image: Windup Games / Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/11/30/hela-of-mice-and-magic-open-world-playground/"
   },
   {
     "id": "a-2026-desk-034",
@@ -1068,14 +1026,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sony-SmartFile-VHS-Tape.jpg/960px-Sony-SmartFile-VHS-Tape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A VHS cassette with a printed label",
-    "coverWidth": 1280,
-    "coverHeight": 865,
-    "imageCredit": "Context image: DeeperThought / Wikimedia Commons, CC BY-SA 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Sony-SmartFile-VHS-Tape.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLicenseName": "CC BY-SA 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1097,7 +1047,13 @@ export const deskStories = [
       "how-a-ghost-sketch-became-waltz-and-jam"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Bunker_Titled-0314858197c95583a34e.jpg",
+    "coverImageAlt": "Bunker Tidy Up official title artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Bunker Tidy Up development team / Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/11/30/find-a-place-for-17437-items/"
   },
   {
     "id": "a-2026-desk-035",
@@ -1118,12 +1074,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Xbox-360-Pro-wController.jpg/960px-Xbox-360-Pro-wController.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An original Xbox 360 with its controller",
-    "coverWidth": 3150,
-    "coverHeight": 4710,
-    "imageCredit": "Context image: Evan-Amos / Wikimedia Commons, Public domain.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox-360-Pro-wController.jpg",
     "body": [
       {
         "heading": "What Happened?",
@@ -1145,7 +1095,13 @@ export const deskStories = [
       "a-playstation-photo-challenge-looks-at-characters-gathering"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GoW-Season02-Keyart-4K-11.10.2026-b5fd74950e1bb18e5446.jpg",
+    "coverImageAlt": "Gears of War: E-Day Season 2 Legacy key art",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: The Coalition / Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/"
   },
   {
     "id": "a-2026-desk-042",
@@ -1166,14 +1122,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Godot_4.6.png/960px-Godot_4.6.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An earlier Godot editor with a 3D scene open",
-    "coverWidth": 2559,
-    "coverHeight": 1369,
-    "imageCredit": "Context image: Gflare / Wikimedia Commons, CC0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Godot_4.6.png",
-    "imageLicense": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "imageLicenseName": "CC0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1195,7 +1143,13 @@ export const deskStories = [
       "rayman-legends-retold-rebuilds-a-familiar-art-style-in-3d"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://godotengine.org/storage/blog/covers/release-candidate-godot-4-8-rc-1.jpg",
+    "coverImageAlt": "Godot 4.8 Release Candidate 1 announcement artwork",
+    "coverWidth": 1280,
+    "coverHeight": 720,
+    "imageCredit": "Image: Godot Engine",
+    "imageSource": "https://godotengine.org/article/release-candidate-godot-4-8-rc-1/"
   },
   {
     "id": "a-2026-desk-012",
@@ -1216,14 +1170,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Godot-3-theme-editor.png/960px-Godot-3-theme-editor.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A screenshot of a game development interface",
-    "coverWidth": 1637,
-    "coverHeight": 931,
-    "imageCredit": "Context image: L10nM4st3r / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Godot-3-theme-editor.png",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1245,7 +1191,13 @@ export const deskStories = [
       "blender-marks-twenty-years-of-open-movies-with-a-frame-by-frame-installation"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/11/3715f9ec9ead02835affdcd3e22d9a27339b6dd8.jpeg",
+    "coverImageAlt": "Featured image from the PlayStation Share of the Week: Gathered gallery",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: PlayStation Blog, Share of the Week",
+    "imageSource": "https://blog.playstation.com/2026/11/27/share-of-the-week-gathered/"
   },
   {
     "id": "a-2026-desk-013",
@@ -1266,12 +1218,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/The_Indian%27s_Vespers_by_Asher_Brown_Durand%2C_1847.jpg/960px-The_Indian%27s_Vespers_by_Asher_Brown_Durand%2C_1847.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A historic landscape painting by Asher Brown Durand",
-    "coverWidth": 3000,
-    "coverHeight": 2230,
-    "imageCredit": "Context image: Asher Brown Durand / Wikimedia Commons, Public domain.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:The_Indian%27s_Vespers_by_Asher_Brown_Durand,_1847.jpg",
     "body": [
       {
         "heading": "What Happened?",
@@ -1293,7 +1239,13 @@ export const deskStories = [
       "second-stone-opens-a-door-to-its-own-shadow"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/11/2a1b04b0d0c0589134242513d7310e67844936c9-scaled.jpeg",
+    "coverImageAlt": "Infinity Nikki Version 3.0 artwork",
+    "coverWidth": 2560,
+    "coverHeight": 1440,
+    "imageCredit": "Image: Infold Games / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/11/26/infinity-nikki-version-3-0-of-yesterday-and-tomorrow-update-live-today-on-ps5/"
   },
   {
     "id": "a-2026-desk-039",
@@ -1314,14 +1266,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Lenny_Kravitz_%2849491445668%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "coverImageAlt": "Lenny Kravitz at a Rock and Roll Hall of Fame induction event",
-    "coverWidth": 671,
-    "coverHeight": 1024,
-    "imageCredit": "Context image: John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA / Wikimedia Commons, CC BY-SA 2.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Lenny_Kravitz_(49491445668).jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/2.0",
-    "imageLicenseName": "CC BY-SA 2.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1343,7 +1287,13 @@ export const deskStories = [
       "ufc-6-swaps-the-octagon-for-ropes-in-its-pride-expansion"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/WOA_Bawma_Wire_img1-45d9824c7277ccbf71d2.jpg",
+    "coverImageAlt": "Bawma in Hitman World of Assassination’s The Mutiny event",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: IO Interactive / Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/11/26/hitman-bawma-elusive-target/"
   },
   {
     "id": "a-2026-desk-014",
@@ -1364,14 +1314,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Eric_Scott_McKinley_Skate_Park.jpg/960px-Eric_Scott_McKinley_Skate_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "Ramps at the Eric Scott McKinley Skate Park",
-    "coverWidth": 1024,
-    "coverHeight": 768,
-    "imageCredit": "Context image: SkateOregon / Wikimedia Commons, CC BY 2.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Eric_Scott_McKinley_Skate_Park.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by/2.0",
-    "imageLicenseName": "CC BY 2.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1393,7 +1335,13 @@ export const deskStories = [
       "playstation-link-opens-up-to-a-wider-group-of-accessory-makers"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2026/11/bc4af3b9af7eabe20204f2228edee81050b007ef.jpg",
+    "coverImageAlt": "December PlayStation Plus Monthly Games lineup artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Sony Interactive Entertainment / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
   },
   {
     "id": "a-2026-desk-040",
@@ -1414,12 +1362,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Xbox-360S-Console-Set.jpg/960px-Xbox-360S-Console-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A black Xbox 360 S and its matching controller",
-    "coverWidth": 2440,
-    "coverHeight": 3360,
-    "imageCredit": "Context image: Evan-Amos / Wikimedia Commons, Public domain.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox-360S-Console-Set.jpg",
     "body": [
       {
         "heading": "What Happened?",
@@ -1441,7 +1383,13 @@ export const deskStories = [
       "godots-sixth-xr-jam-produces-28-games-on-an-adrift-theme"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/SiegfriedX_Hero-9f3819b094a6b992cdfa.jpg",
+    "coverImageAlt": "SiegfriedX feature artwork from the Xbox Gamerscore interview",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Xbox Wire",
+    "imageSource": "https://news.xbox.com/en-us/2026/11/25/achievements-10-million-gamerscore-interview/"
   },
   {
     "id": "a-2026-desk-075",
@@ -1462,14 +1410,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Xbox_Adaptive_Controller_V%26A.JPG/960px-Xbox_Adaptive_Controller_V%26A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An Xbox Adaptive Controller with two large round buttons",
-    "coverWidth": 3303,
-    "coverHeight": 1755,
-    "imageCredit": "Context image: Geni / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox_Adaptive_Controller_V%26A.JPG",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1491,7 +1431,13 @@ export const deskStories = [
       "gears-of-war-revisits-twenty-years-of-squad-memories"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://ablegamers.org/wp-content/uploads/2026/08/20251122_105921-scaled.jpg",
+    "coverImageAlt": "Players competing at monitors during an AbleGamers Adaptive Gaming Tour stop",
+    "coverWidth": 1920,
+    "coverHeight": 2560,
+    "imageCredit": "Image: AbleGamers",
+    "imageSource": "https://ablegamers.org/our-programs/adaptive-gaming-tour/"
   },
   {
     "id": "a-2026-desk-044",
@@ -1512,14 +1458,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Godot_4.6.png/960px-Godot_4.6.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A Godot editor screen with an example 3D project",
-    "coverWidth": 2559,
-    "coverHeight": 1369,
-    "imageCredit": "Context image: Gflare / Wikimedia Commons, CC0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Godot_4.6.png",
-    "imageLicense": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "imageLicenseName": "CC0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1541,7 +1479,13 @@ export const deskStories = [
       "blender-marks-twenty-years-of-open-movies-with-a-frame-by-frame-installation"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://godotengine.org/assets/showcase/showreels/2026.jpg",
+    "coverImageAlt": "Godot Showreel 2026 cover artwork",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Godot Engine",
+    "imageSource": "https://godotengine.org/article/godot-showreel-2026/"
   },
   {
     "id": "a-2026-desk-068",
@@ -1562,14 +1506,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sony-SmartFile-VHS-Tape.jpg/960px-Sony-SmartFile-VHS-Tape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An example of an analog video cassette",
-    "coverWidth": 1280,
-    "coverHeight": 865,
-    "imageCredit": "Context image: DeeperThought / Wikimedia Commons, CC BY-SA 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Sony-SmartFile-VHS-Tape.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLicenseName": "CC BY-SA 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1591,7 +1527,13 @@ export const deskStories = [
       "playstation-blog-asks-readers-to-judge-19-categories"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://drop-assets.ea.com/images/1GvbqCLw9PpjvgQU5FG5FI/e84619158ea5e966c52a2f55d88ed3f0/EACOM-News-EA_Classics_Feature_Article_16x9-Screenshot_02.jpg?im=AspectCrop=%2816,9%29,xPosition=0.5,yPosition=0.5",
+    "coverImageAlt": "The Electronic Arts archive room, with shelves and stacks of labeled media boxes",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Electronic Arts",
+    "imageSource": "https://www.ea.com/about/news/from-the-vault-to-your-library"
   },
   {
     "id": "a-2026-desk-019",
@@ -1612,14 +1554,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Border_Collie_agility_dogwalk.jpg/960px-Border_Collie_agility_dogwalk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A black and white border collie crossing a raised agility plank",
-    "coverWidth": 2048,
-    "coverHeight": 1371,
-    "imageCredit": "Context image: Ron Armstrong from Helena, MT, USA / Wikimedia Commons, CC BY 2.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Border_Collie_agility_dogwalk.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by/2.0",
-    "imageLicenseName": "CC BY 2.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1641,7 +1575,13 @@ export const deskStories = [
       "how-a-ghost-sketch-became-waltz-and-jam"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/11/35ee932cfac0044b7c4d4d1d41f95533dd2f3202-scaled.jpg",
+    "coverImageAlt": "Hounded official game artwork",
+    "coverWidth": 2560,
+    "coverHeight": 1440,
+    "imageCredit": "Image: Imprnt Studios / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/11/17/introducing-hounded-crafting-the-dog-adventure-coming-to-ps5-in-2027/"
   },
   {
     "id": "a-2026-desk-020",
@@ -1662,14 +1602,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Daejeon_Hanbat_Baseball_Stadium_Summer_2023.jpg/960px-Daejeon_Hanbat_Baseball_Stadium_Summer_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "The field and stands at Daejeon Hanbat Baseball Stadium",
-    "coverWidth": 3264,
-    "coverHeight": 2448,
-    "imageCredit": "Context image: Pmlydon / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Daejeon_Hanbat_Baseball_Stadium_Summer_2023.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1691,7 +1623,13 @@ export const deskStories = [
       "arc-raiders-enters-game-pass-on-console-and-pc"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://blog.playstation.com/tachyon/2048/11/b629a310e4bac8288f76e56b99624cb57b67037e-scaled.jpg",
+    "coverImageAlt": "MLB The Show 27 announcement artwork",
+    "coverWidth": 2560,
+    "coverHeight": 1440,
+    "imageCredit": "Image: San Diego Studio / PlayStation Blog",
+    "imageSource": "https://blog.playstation.com/2026/11/17/first-details-on-mlb-the-show-27/"
   },
   {
     "id": "a-2026-desk-046",
@@ -1712,14 +1650,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Godot_3.1_screenshot.png/960px-Godot_3.1_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An archived view of the Godot 3.1 editor",
-    "coverWidth": 1280,
-    "coverHeight": 962,
-    "imageCredit": "Context image: AfterCadaver / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Godot_3.1_screenshot.png",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1741,7 +1671,13 @@ export const deskStories = [
       "jetbrains-renews-its-top-tier-godot-sponsorship"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://godotengine.org/storage/blog/covers/partners_manus_sponsorship_2026_announcement.jpg",
+    "coverImageAlt": "Godot Foundation and Manus platinum sponsorship announcement graphic",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Godot Engine",
+    "imageSource": "https://godotengine.org/article/partners_manus_sponsorship_2026_announcement/"
   },
   {
     "id": "a-2026-desk-056",
@@ -1762,14 +1698,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Blender_Graphic_Menu.jpg/960px-Blender_Graphic_Menu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An early Blender interface showing a 3D workspace",
-    "coverWidth": 1152,
-    "coverHeight": 775,
-    "imageCredit": "Context image: Jeremy B / Wikimedia Commons, CC BY-SA 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Blender_Graphic_Menu.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLicenseName": "CC BY-SA 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1791,7 +1719,11 @@ export const deskStories = [
       "rayman-legends-retold-rebuilds-a-familiar-art-style-in-3d"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://code.blender.org/wp-content/uploads/2026/10/dogwalk_splat_in_blender-1024x642.webp?x95207",
+    "coverImageAlt": "A Gaussian splat scene open in the Blender editor",
+    "imageCredit": "Image: Blender Developers",
+    "imageSource": "https://code.blender.org/2026/10/splatting-the-gaussians-into-blender/"
   },
   {
     "id": "a-2026-desk-047",
@@ -1812,14 +1744,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Editor_de_animaci%C3%B3n_de_Godot_3.4.2.png/960px-Editor_de_animaci%C3%B3n_de_Godot_3.4.2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "Animation tools in an earlier Godot release",
-    "coverWidth": 1366,
-    "coverHeight": 697,
-    "imageCredit": "Context image: Reallydumb2k20 / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Editor_de_animaci%C3%B3n_de_Godot_3.4.2.png",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1841,7 +1765,13 @@ export const deskStories = [
       "manus-joins-the-godot-foundation-at-platinum-level"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://godotengine.org/storage/blog/covers/partners_jetbrains_sponsorship_renewal_2027.jpg",
+    "coverImageAlt": "Godot Foundation and JetBrains sponsorship renewal graphic",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Godot Engine",
+    "imageSource": "https://godotengine.org/article/partners_jetbrains_sponsorship_renewal_2027/"
   },
   {
     "id": "a-2026-desk-058",
@@ -1862,14 +1792,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Blender_Foundation_conference_2012.jpg/960px-Blender_Foundation_conference_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An archival group photo from a Blender conference",
-    "coverWidth": 1200,
-    "coverHeight": 325,
-    "imageCredit": "Context image: The Blender Foundation (official website; archived link 14 April 2014) / Wikimedia Commons, CC BY-SA 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Blender_Foundation_conference_2012.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLicenseName": "CC BY-SA 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1891,7 +1813,13 @@ export const deskStories = [
       "how-a-ghost-sketch-became-waltz-and-jam"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://static.wixstatic.com/media/36343b_76f9885187b0412fa21c1c12b8c4fc34~mv2.jpg/v1/fill/w_1421,h_982,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Agarmon%20Encyclopedia%20-%20Leaked%20Edition%2C%202025%2C%20TZUSOO%2C%20Photograph%20by%20Hong%20Cheolki%2C%20Image%20pro.jpg",
+    "coverImageAlt": "Installation view of Agarmon Encyclopedia — Leaked Edition by TZUSOO",
+    "coverWidth": 1421,
+    "coverHeight": 982,
+    "imageCredit": "Image: Hong Cheolki / TZUSOO",
+    "imageSource": "https://www.tzusoo.com/agarmon-encyclopedia"
   },
   {
     "id": "a-2026-desk-049",
@@ -1912,14 +1840,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bodiam-castle-10My8-1197.jpg/960px-Bodiam-castle-10My8-1197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "Bodiam Castle and its moat",
-    "coverWidth": 1348,
-    "coverHeight": 899,
-    "imageCredit": "Context image: Antony McCallum / Wikimedia Commons, CC BY-SA 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Bodiam-castle-10My8-1197.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLicenseName": "CC BY-SA 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1941,7 +1861,13 @@ export const deskStories = [
       "second-stone-opens-a-door-to-its-own-shadow"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://godotengine.org/assets/showcase/sovereign-tower/thumbnail.jpg",
+    "coverImageAlt": "Sovereign Tower official game art",
+    "coverWidth": 1232,
+    "coverHeight": 706,
+    "imageCredit": "Image: Wild Wits Games / Godot Engine",
+    "imageSource": "https://godotengine.org/article/godot-showcase-sovereign-tower/"
   },
   {
     "id": "a-2026-desk-051",
@@ -1962,14 +1888,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Godot_4.2_Main_window_Spanish.webp/960px-Godot_4.2_Main_window_Spanish.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An archive view of the Godot editor interface in Spanish",
-    "coverWidth": 2560,
-    "coverHeight": 1440,
-    "imageCredit": "Context image: Juan Linietsky, Ariel Manzur / Godot Engine contributors / Andrea Calabró / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Godot_4.2_Main_window_Spanish.webp",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -1991,7 +1909,13 @@ export const deskStories = [
       "rayman-legends-retold-rebuilds-a-familiar-art-style-in-3d"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://godotengine.org/storage/blog/covers/godot_xreal_aura_launch_nowon.jpg",
+    "coverImageAlt": "Godot’s XREAL AURA launch announcement graphic",
+    "coverWidth": 1280,
+    "coverHeight": 720,
+    "imageCredit": "Image: Godot Engine",
+    "imageSource": "https://godotengine.org/article/godot-xreal-aura-launch/"
   },
   {
     "id": "a-2026-desk-052",
@@ -2012,14 +1936,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Meta_Quest_3_-_3.jpg/960px-Meta_Quest_3_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A Meta Quest 3 mixed-reality headset on display",
-    "coverWidth": 3009,
-    "coverHeight": 2118,
-    "imageCredit": "Context image: Kyu3a / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3_-_3.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -2041,7 +1957,13 @@ export const deskStories = [
       "twenty-years-of-play-take-one-xbox-player-to-ten-million-gamerscore"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://godotengine.org/storage/blog/covers/xr-gamejam-vi-godot-xr-community.jpg",
+    "coverImageAlt": "Artwork for the sixth Godot XR Community Game Jam",
+    "coverWidth": 1280,
+    "coverHeight": 720,
+    "imageCredit": "Image: Godot Engine",
+    "imageSource": "https://godotengine.org/article/godot-xr-update-oct2026/"
   },
   {
     "id": "a-2026-desk-070",
@@ -2062,14 +1984,6 @@ export const deskStories = [
     "contentType": "Feature",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Japanese_computer_arcade_gaming_machine.jpg/960px-Japanese_computer_arcade_gaming_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "An arcade gaming machine in Japan",
-    "coverWidth": 2448,
-    "coverHeight": 3264,
-    "imageCredit": "Context image: User:Piotrus / Wikimedia Commons, CC BY 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Japanese_computer_arcade_gaming_machine.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by/3.0",
-    "imageLicenseName": "CC BY 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -2091,7 +2005,13 @@ export const deskStories = [
       "playstation-blog-asks-readers-to-judge-19-categories"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://gamehistory.org/wp-content/uploads/2026/10/williamson_Dreamcast-@-Tokyo-Game-Show-1999-Autumn.jpg",
+    "coverImageAlt": "The Dreamcast pavilion at Tokyo Game Show Autumn 1999, from the archive collection",
+    "coverWidth": 640,
+    "coverHeight": 480,
+    "imageCredit": "Image: Colin Williamson / Video Game History Foundation",
+    "imageSource": "https://gamehistory.org/williamson-photos/"
   },
   {
     "id": "a-2026-desk-061",
@@ -2112,14 +2032,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Blender_Foundation_conference_2012.jpg/960px-Blender_Foundation_conference_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A historical photo from a Blender community conference",
-    "coverWidth": 1200,
-    "coverHeight": 325,
-    "imageCredit": "Context image: The Blender Foundation (official website; archived link 14 April 2014) / Wikimedia Commons, CC BY-SA 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Blender_Foundation_conference_2012.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLicenseName": "CC BY-SA 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -2141,7 +2053,11 @@ export const deskStories = [
       "godots-annual-showreel-draws-422-submissions"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://studio.blender.org/files/public/thumbnail/d0/9d/d09dd3df3b5e6689abe6b02584814099_m.webp",
+    "coverImageAlt": "The Blender Conference 2026 installation celebrating twenty years of Open Movies",
+    "imageCredit": "Image: Blender Foundation",
+    "imageSource": "https://studio.blender.org/blog/making-of-the-blender-open-movies-exhibition/"
   },
   {
     "id": "a-2026-desk-062",
@@ -2162,14 +2078,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Blender_Foundation_conference_2012.jpg/960px-Blender_Foundation_conference_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "Participants at an archived Blender Foundation conference",
-    "coverWidth": 1200,
-    "coverHeight": 325,
-    "imageCredit": "Context image: The Blender Foundation (official website; archived link 14 April 2014) / Wikimedia Commons, CC BY-SA 3.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Blender_Foundation_conference_2012.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageLicenseName": "CC BY-SA 3.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -2191,7 +2099,13 @@ export const deskStories = [
       "manus-joins-the-godot-foundation-at-platinum-level"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "assets/articles/blender-annual-report-2025-cover.jpg",
+    "coverImageAlt": "Cover of the Blender Annual Report 2025",
+    "coverWidth": 1100,
+    "coverHeight": 1100,
+    "imageCredit": "Image: Blender Foundation, 2025 Annual Report",
+    "imageSource": "https://download.blender.org/foundation/Blender-Foundation-Annual-Report-2025.pdf"
   },
   {
     "id": "a-2026-desk-103",
@@ -2212,12 +2126,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nintendo-Switch-Pro-Controller-FL.jpg/960px-Nintendo-Switch-Pro-Controller-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A Nintendo Switch Pro Controller seen from the front",
-    "coverWidth": 4500,
-    "coverHeight": 3500,
-    "imageCredit": "Context image: Evan-Amos / Wikimedia Commons, Public domain.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg",
     "body": [
       {
         "heading": "What Happened?",
@@ -2239,7 +2147,13 @@ export const deskStories = [
       "arc-raiders-enters-game-pass-on-console-and-pc"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3751230/3685920e22d7c0a4ad25df986a98d1026f6b2fa3/ss_3685920e22d7c0a4ad25df986a98d1026f6b2fa3.1920x1080.jpg?t=1796268644",
+    "coverImageAlt": "Danganronpa 2x2 gameplay screenshot",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Spike Chunsoft / Steam",
+    "imageSource": "https://store.steampowered.com/app/3751230/"
   },
   {
     "id": "a-2026-desk-106",
@@ -2260,14 +2174,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/ESO_2.2-m_WFI_Image_of_the_Tarantula_Nebula_%284598317299%29.jpg/960px-ESO_2.2-m_WFI_Image_of_the_Tarantula_Nebula_%284598317299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A telescope image of the Tarantula Nebula",
-    "coverWidth": 2850,
-    "coverHeight": 2109,
-    "imageCredit": "Context image: NASA Goddard Space Flight Center from Greenbelt, MD, USA / Wikimedia Commons, CC BY 2.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:ESO_2.2-m_WFI_Image_of_the_Tarantula_Nebula_(4598317299).jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by/2.0",
-    "imageLicenseName": "CC BY 2.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -2289,7 +2195,13 @@ export const deskStories = [
       "ufc-6-swaps-the-octagon-for-ropes-in-its-pride-expansion"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000135071/3510a02ed56341ce106a921aa0238f0679ec7e5df41e54fe42a9daa3b5cdb3a9",
+    "coverImageAlt": "Metroid Ravenous gameplay screenshot from Nintendo Switch 2",
+    "coverWidth": 1920,
+    "coverHeight": 1080,
+    "imageCredit": "Image: Nintendo",
+    "imageSource": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/"
   },
   {
     "id": "a-2026-desk-101",
@@ -2310,14 +2222,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Tokyo_Skyline20210123.jpg/960px-Tokyo_Skyline20210123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A view across Tokyo used to illustrate the story about a fictional city",
-    "coverWidth": 2048,
-    "coverHeight": 1366,
-    "imageCredit": "Context image: Nryate / Wikimedia Commons, CC BY-SA 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Tokyo_Skyline20210123.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageLicenseName": "CC BY-SA 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -2339,7 +2243,13 @@ export const deskStories = [
       "where-winds-meet-follows-the-waterways-into-jiangnan"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://assets.topics.apps-jp.nintendo.com/image/2026/06/03055740400323/1280/e47806dc1bb24966a2b9c15f3da3ed34.jpg",
+    "coverImageAlt": "Official Kingdom Hearts IV screenshot from Nintendo’s game reveal",
+    "coverWidth": 1280,
+    "coverHeight": 720,
+    "imageCredit": "Image: Square Enix / Nintendo",
+    "imageSource": "https://www.nintendo.com/jp/topics/article/cc25f241-062d-4452-8119-407a16c72798"
   },
   {
     "id": "a-2026-desk-102",
@@ -2360,14 +2270,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Yasaka_Pagode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "coverImageAlt": "The Yasaka Pagoda in Kyoto",
-    "coverWidth": 549,
-    "coverHeight": 732,
-    "imageCredit": "Context image: Piet Parkiet / Wikimedia Commons, CC BY 4.0.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Yasaka_Pagode.jpg",
-    "imageLicense": "https://creativecommons.org/licenses/by/4.0",
-    "imageLicenseName": "CC BY 4.0",
     "body": [
       {
         "heading": "What Happened?",
@@ -2389,7 +2291,13 @@ export const deskStories = [
       "second-stone-opens-a-door-to-its-own-shadow"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://images.ctfassets.net/pkeegl0voupm/2f6y7wV4zhHZRsTQQgQLtQ/4e699957ab604837b09933d2c7fa2147/Onimushawots_bnr.png",
+    "coverImageAlt": "Onimusha: Way of the Sword official artwork",
+    "coverWidth": 820,
+    "coverHeight": 461,
+    "imageCredit": "Image: Capcom / Nintendo",
+    "imageSource": "https://www.nintendo.com/my/news/article/2nhYzBsAZrNqWDxdw8NVoG"
   },
   {
     "id": "a-2026-desk-104",
@@ -2410,12 +2318,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Iridescent_Glory_of_Nearby_Planetary_Nebula_Showcased_on_Astronomy_Day_%28heic0307a%29.jpg/960px-Iridescent_Glory_of_Nearby_Planetary_Nebula_Showcased_on_Astronomy_Day_%28heic0307a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A space telescope image of a planetary nebula",
-    "coverWidth": 8000,
-    "coverHeight": 8000,
-    "imageCredit": "Context image: NASA, NOAO, ESA, the Hubble Helix Nebula Team, M. Meixner (STScI), and T.A. Rector (NRAO) / Wikimedia Commons, Public domain.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Iridescent_Glory_of_Nearby_Planetary_Nebula_Showcased_on_Astronomy_Day_(heic0307a).jpg",
     "body": [
       {
         "heading": "What Happened?",
@@ -2437,7 +2339,13 @@ export const deskStories = [
       "ufc-6-swaps-the-octagon-for-ropes-in-its-pride-expansion"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/Orbitals/128083-128084-nintendo-switch-2-orbitals-ss-1-1280x720",
+    "coverImageAlt": "Orbitals screenshot from the Nintendo Switch 2 edition",
+    "coverWidth": 1280,
+    "coverHeight": 720,
+    "imageCredit": "Image: Nintendo",
+    "imageSource": "https://www.nintendo.com/us/store/products/orbitals-128083/"
   },
   {
     "id": "a-2026-desk-105",
@@ -2458,12 +2366,6 @@ export const deskStories = [
     "contentType": "News",
     "publishedAt": "2026-12-03",
     "readingTime": 1,
-    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nintendo-Switch-Pro-Controller-FL.jpg/960px-Nintendo-Switch-Pro-Controller-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "coverImageAlt": "A Nintendo Switch Pro Controller",
-    "coverWidth": 4500,
-    "coverHeight": 3500,
-    "imageCredit": "Context image: Evan-Amos / Wikimedia Commons, Public domain.",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg",
     "body": [
       {
         "heading": "What Happened?",
@@ -2485,6 +2387,12 @@ export const deskStories = [
       "ufc-6-swaps-the-octagon-for-ropes-in-its-pride-expansion"
     ],
     "featured": false,
-    "publicationStatus": "published"
+    "publicationStatus": "published",
+    "coverImage": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000092408/3c911c715811d94542d031615164120e8e0a86a0b139809a0184e7cb272ac6d5",
+    "coverImageAlt": "Dragon Quest Monsters: The Withered World in-game screenshot",
+    "coverWidth": 1280,
+    "coverHeight": 720,
+    "imageCredit": "Image: Square Enix / Nintendo",
+    "imageSource": "https://www.nintendo.com/us/store/products/dragon-quest-monsters-the-withered-world-switch/"
   }
 ];
