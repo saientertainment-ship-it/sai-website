@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SAI Entertainment — Global Gaming Editorial</title>
   <meta name="description" content="SAI Entertainment is an independent global gaming editorial media platform exploring the connections between video games, creativity, industry and culture.">
-  <meta name="theme-color" content="#F2EEE3">
+  <meta name="theme-color" content="#242D25">
   <link rel="canonical" href="https://saientertainment-ship-it.github.io/sai-website/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SAI Entertainment">
   <meta property="og:title" content="SAI Entertainment — What happens in between.">
   <meta property="og:description" content="Global gaming. Connected perspectives.">
   <meta property="og:url" content="https://saientertainment-ship-it.github.io/sai-website/">
@@ -17,25 +18,82 @@
   <meta name="twitter:title" content="SAI Entertainment — What happens in between.">
   <meta name="twitter:description" content="Global gaming. Connected perspectives.">
   <meta name="twitter:image" content="https://saientertainment-ship-it.github.io/sai-website/assets/brand/social.webp">
-  <link rel="icon" href="assets/brand/mark.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/brand/mark.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SAI Entertainment","url":"https://saientertainment-ship-it.github.io/sai-website/","inLanguage":"en-US"}</script>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Motion is opt-in: initial animation states only apply when the visitor allows motion.
+    (function (d) {
+      var r = d.documentElement;
+      r.classList.add('js');
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('motion');
+    })(document);
+  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SAI Entertainment","url":"https://saientertainment-ship-it.github.io/sai-website/","inLanguage":"en-US","publisher":{"@type":"Organization","name":"SAI Entertainment","slogan":"What happens in between.","logo":"https://saientertainment-ship-it.github.io/sai-website/assets/brand/logo.png"}}</script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script type="module" src="app.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="header">
-    <div class="shell masthead">
-      <a class="logo" href="#home" aria-label="SAI Entertainment home"><img src="assets/brand/logo.png" width="713" height="261" alt=""></a>
-      <nav id="nav" aria-label="Main navigation"></nav>
-      <a class="search-icon" href="#search" aria-label="Search"><span aria-hidden="true"></span></a>
-      <button id="menu" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-ink="dark">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="SAI Entertainment home">
+        <svg class="logo" viewBox="0 0 712 260" aria-hidden="true" focusable="false">
+          <path class="logo-a" d="M70,5L70.5,62L157,62.8L157.6,125L205,126.8L206.1,128L206.8,200L253.5,200L254,69L197,68.2L196.8,5L196,4.3L157,4.2L71,4.2L70,5Z"/>
+          <path class="logo-b" d="M4,72.8L4,256.8L177.6,257L177.8,198L65.8,197L65.7,73L4,72.8Z"/>
+          <path class="logo-word" d="M408,34L325,34.7L309,39.8L300.3,46L293.6,53L288.7,61L284.8,72L283.4,83L283.7,93L285.7,103L289.8,113L294.4,120L302,127.3L315,134.3L330,137.2L406,137.4L412,141.1L414.4,149L413.3,154L411,157.4L408,159.5L403,161L287,161.1L286.7,200L416,200.1L427,197.4L437,192.3L443,187.4L449.2,180L455.2,169L458.2,158L458.5,138L456.3,129L452.4,120L446.4,112L439,105.5L427,99.6L416,97.6L338,97.5L332,95.3L327.7,89L327.3,84L328.8,79L333,74.8L339,73L456,72.7L456,33.6L408,34ZM538,34L523,34.9L513,37.9L505,41.7L496,48.7L487.6,58L481.8,67L477.7,76L472.7,93L470.6,109L470.4,199L471,199.8L512,199.8L512.8,199L512.8,163L514,161.5L603,161.6L604.3,163L605,199.7L649,200L649.9,199L649.9,96L646.4,77L638.2,60L631,51.4L623,44.6L617,40.8L604,35.8L591,33.6L538,34ZM663,34.3L662.5,199L664,200.1L707,200.3L707.9,199L707.3,35L663,34.3ZM535.3,75L581,74.7L587,75.8L593,78.5L598.3,84L602.3,94L604,106L603.7,125L513.3,125L513.6,104L517,90L519.5,85L524,79.7L529,76.7L535.3,75Z"/>
+          <path class="logo-ent" d="M287,225.8L286.1,227L286,250L287,251.2L302.3,251L303.3,250L302.6,247L290.8,246L291,240.6L301,240.2L301.5,237L291.4,236L290.6,235L291,230.5L302,230.3L302.9,229L302.3,226L287,225.8ZM319,225.8L317.9,227L318,250L319,251.1L322,251L322.7,250L323,234.6L334,250.8L338.3,251L338.2,226L335,225.9L334.3,227L334,242.3L323,226.2L319,225.8ZM353,225.8L352.1,227L352.4,230L359.7,231L359.6,250L361,251.1L364,251.1L364.6,231L372,230L372.4,227L371,225.8L353,225.8ZM387,225.8L385.8,227L386,250.8L403,250.8L403,246.9L390.7,246L391,240.6L401,240.2L401.6,237L401,236.2L391,236L390.6,231L402,230.4L403,226.8L402,225.9L387,225.8ZM419,225.8L418.1,227L418.4,251L422.6,251L423.1,243L424,241.8L426,241.8L428,243L433,251L438,251L432.6,242L437.6,236L437.6,232L436.2,229L430,225.8L419,225.8ZM451,225.9L450,227L450.2,230L457.7,231L457.7,250L459,251.2L462,251.2L462.9,250L462.8,231L470,230.1L470.5,227L469,225.8L451,225.9ZM490,225.8L488.3,227L479.8,251L484,251.1L486.1,246L491,245.3L496,245.4L498.6,251L503,251.1L503.4,250L494.6,227L493,225.8L490,225.8ZM518,225.8L517.1,227L517,250L518,251.2L521,251.2L522.3,250L522.2,227L521,225.8L518,225.8ZM539,225.9L539,250.8L542,251.2L543.6,250L544,234.7L554.9,251L559.2,251L559.1,226L556,225.8L554.8,227L555,242.1L544,226.4L539,225.9ZM577,225.8L577,251L580,251.2L581.4,250L582,235.7L587.7,248L591,248.8L598,234.8L598.2,250L599,251.1L602.3,251L603,243L602.4,226L597,226.3L590,242.3L583,226.6L577,225.8ZM620,225.9L620,251L637,251L637,246.9L624.5,246L625,240.4L635,240L635,236.4L625,236.2L624.5,235L625,230.4L636,230.4L637.1,229L637,226.6L636,225.7L620,225.9ZM654,225.9L652.8,227L653,250.6L657,250.9L657.6,250L658,234.8L669,251L673.2,251L673.4,226L670,225.7L669,227L669,242L658,226.3L654,225.9ZM689,225.9L687.8,227L688.2,230L695.6,231L695.6,250L697,251.2L700,251.2L700.8,250L700.6,231L707.9,230L708.3,227L707,225.8L689,225.9ZM423.1,231L424,230.2L431,230.8L432.4,235L430,237.5L424,237.7L423.1,237L423.1,231ZM490.6,233L492,233L494,241.2L488.6,241L490.6,233Z"/>
+        </svg>
+      </a>
+      <nav id="nav" class="nav" aria-label="Main navigation">
+        <ul role="list">
+          <li><a href="#category/worlds">Worlds</a></li>
+          <li><a href="#category/craft">Craft</a></li>
+          <li><a href="#category/play">Play</a></li>
+          <li><a href="#category/industry">Industry</a></li>
+          <li><a href="#category/culture">Culture</a></li>
+          <li class="nav-sep" aria-hidden="true"></li>
+          <li><a href="#weekly">SAI Weekly</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+      <div class="bar-actions">
+        <a class="search-link" href="#search" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+        </a>
+        <button id="menu" class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="menu-label">Menu</span>
+          <svg class="glyph" viewBox="0 0 22 22" aria-hidden="true"><rect class="g-a" x="2" y="2" width="6" height="6"/><rect class="g-b" x="8" y="8" width="6" height="6"/><rect class="g-c" x="14" y="14" width="6" height="6"/></svg>
+        </button>
+      </div>
     </div>
   </header>
-  <main id="main" class="shell" tabindex="-1"><noscript>Enable JavaScript to browse the SAI Entertainment editorial archive.</noscript></main>
-  <footer id="footer"></footer>
+
+  <div id="mobile-menu" class="menu" data-theme="dark" hidden>
+    <nav aria-label="Mobile navigation">
+      <ul class="menu-sections" role="list">
+        <li><a href="#category/worlds">Worlds <span class="label">Worlds &amp; lore</span></a></li>
+        <li><a href="#category/craft">Craft <span class="label">Making games</span></a></li>
+        <li><a href="#category/play">Play <span class="label">Playing games</span></a></li>
+        <li><a href="#category/industry">Industry <span class="label">The business</span></a></li>
+        <li><a href="#category/culture">Culture <span class="label">Games &amp; society</span></a></li>
+      </ul>
+      <ul class="menu-pages" role="list">
+        <li><a href="#weekly">SAI Weekly</a></li>
+        <li><a href="#stories">Archive</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#search">Search</a></li>
+      </ul>
+    </nav>
+    <p class="menu-foot">What happens<br>in between<span class="amber-cell" aria-hidden="true"></span></p>
+  </div>
+
+  <main id="main" tabindex="-1"><noscript><div class="wrap noscript">Enable JavaScript to browse the SAI Entertainment editorial archive.</div></noscript></main>
+  <footer id="footer" class="site-footer field" data-theme="dark"></footer>
 </body>
 </html>

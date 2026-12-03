@@ -8,9 +8,15 @@ Run `python -m http.server 8000` from the repository root and open `http://local
 
 ## Files
 
-- `index.html` contains the shell, metadata and site structured data.
-- `app.js` contains hash routing, the search and archive, and browser-local campaign prototypes.
-- `style.css` contains the responsive layout, brand tokens and reduced-motion rules.
+- `index.html` contains the shell, static navigation, the vector logo traced from the brand kit, metadata and structured data. GSAP 3.12.5 and ScrollTrigger load from cdnjs.
+- `app.js` contains hash routing, page templates, the search and archive, header/menu behaviour, view transitions and browser-local campaign prototypes.
+- `motion.js` contains the motion system (tokens, per-route init and cleanup, text splitting, scroll sequences, mobile menu). Motion only runs when GSAP loads and the visitor has not asked for reduced motion; otherwise every element is shown in its final state.
+- `grid.js` draws the hero's archive pattern on canvas (corner and step tiles that morph under the pointer; dormant when idle, static under reduced motion).
+- `art.js` builds brand artwork from the kit's corner and step modules: campaign illustrations, the Weekly cover concept and small glyphs.
+- `style.css` contains brand tokens, the type scale, layout, section identities, view-transition and reduced-motion rules.
+- `assets/kit/` contains web-sized brand mockups and the Gaming Through Time stickers from the approved brand kit.
+- `assets/articles/` contains article covers. The current four are free-licensed Wikimedia Commons files (CC BY, CC BY-SA or public domain), credited on each article. Optional `coverFit: 'contain'` shows a logo whole instead of cropping it.
+- `DESIGN.md` documents the tokens, type, modules and motion rules.
 - `content/editorial.js` owns category definitions and the editable article, edition, contact and Story Map records.
 - `content/pages.js` contains institutional and campaign copy.
 - `assets/brand/` contains the supplied raster identity extracts. Whenever possible, source approved production logos directly from the brand owner.
