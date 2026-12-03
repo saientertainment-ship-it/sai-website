@@ -1,4 +1,4 @@
-import { articles, categories, channels, issues, issueSections, storyMapEntries } from './content/editorial.js';
+import { articles, categories, channels, issues, issueSections, storyMapEntries } from './content/editorial.js?v=1207a56';
 import { about, campaigns, description, project, standards } from './content/pages.js';
 import { aboutArt, actionSteps, arrow, arrowUp, artFor, categoryArtwork, eraIcon, glyph, heroArt, weeklyCover } from './art.js';
 import { initMotion, teardownMotion, animateMenu } from './motion.js';
